@@ -72,7 +72,7 @@
   .bg-navy{background:var(--navy);color:#fff}
   .bg-navy p{color:#c9d3e0}
   .eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin-bottom:12px}
-  .bg-navy .eyebrow{color:#5fd1b9}
+  /* .bg-navy .eyebrow{color:#5fd1b9} */
   h1{font-size:clamp(34px,5vw,54px);line-height:1.1;font-weight:800}
   h2{font-size:clamp(28px,3.6vw,40px);line-height:1.2;font-weight:800;margin-bottom:16px}
   h3{font-size:18px;font-weight:700;margin-bottom:6px}
@@ -125,7 +125,7 @@
   .video{aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000}
   .video iframe{width:100%;height:100%;border:0}
 
-  /* RELATÓRIO 
+  /* RELATÓRIO */
   .report{background:#fff;color:var(--text);border-radius:var(--radius);padding:32px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
   .report h4{font-size:16px;margin-bottom:20px}
   .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
@@ -133,7 +133,7 @@
   .kpi b{font-size:28px;color:var(--green);display:block;line-height:1.1}
   .kpi span{font-size:13px;color:var(--muted)}
   .report small{display:block;margin-top:16px;color:var(--muted);font-size:12px}
-*/
+
   /* PILARES */
   .pillar .tag{display:inline-block;background:var(--green-l);color:var(--green);font-size:13px;font-weight:700;padding:6px 14px;border-radius:8px;margin-bottom:20px}
   .pillar li{list-style:none;margin-bottom:16px}
@@ -145,13 +145,13 @@
   .quote p{font-size:18px;color:var(--muted);margin-bottom:16px}
   .quote strong{color:var(--text)}
 
-  /* ROI 
+  /* ROI */
   .calc{background:#fff;border-radius:var(--radius);padding:32px;border:1px solid var(--line)}
   .calc label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
   .calc input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit}
   .result{margin-top:24px;background:var(--green-l);border-radius:12px;padding:20px}
   .result b{font-size:30px;color:var(--green);display:block}
-  */
+
   /* DEPOIMENTOS */
   .testi p{font-style:italic;color:var(--muted);margin-bottom:20px}
   .who{display:flex;gap:12px;align-items:center}
@@ -379,6 +379,27 @@
   </div>
 </section>
 
+<!-- FAIXA DE CONFIANÇA 
+<div class="trust">
+  <div class="container">
+    <span>1º mês de isenção</span>
+    <span>Sem fidelidade</span>
+    <span>Sem taxa de implantação</span>
+    <span>Adequado à LGPD e CFM</span>
+  </div>
+</div>
+-->
+
+<!-- FAIXA DE CONFIANÇA -->
+<div class="bg-slate-50 border-t border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-5 py-5 flex flex-wrap justify-center md:justify-between gap-x-8 gap-y-3 text-sm font-semibold !text-slate-600">
+    <span class="flex items-center gap-2"><span class="!text-emerald-500">✓</span>1º mês de isenção</span>
+    <span class="flex items-center gap-2"><span class="!text-emerald-500">✓</span>Sem fidelidade</span>
+    <span class="flex items-center gap-2"><span class="!text-emerald-500">✓</span>Sem taxa de implantação</span>
+    <span class="flex items-center gap-2"><span class="!text-emerald-500">✓</span>Adequado à LGPD e CFM</span>
+  </div>
+</div>
+
 <script>
   const slides = document.querySelectorAll('#hero .slide');
   const dots = document.getElementById('dots');
@@ -425,23 +446,13 @@
 </script>
 
 
+
+<!--
 <section id="recursos" class="max-w-7xl mx-auto px-5 py-16">
 
-<div class="trust">
-  <div class="container">
-    <span>Adequado à LGPD e CFM</span>
-    <span>Integrado ao Google Agenda</span>
-    <span>Sem taxa de implantação</span>
-    <span>Sem fidelidade</span>
-  </div>
-</div>
-
-  
-  <h2 class="text-2xl font-bold text-navy mb-8">O que o Assistente faz pela sua clínica</h2>
-
+  <h2 class="text-2xl font-bold text-navy mb-8">O que o Assistente faz</h2>
   <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-
-    <!-- Card -->
+    <-- Card 
     <a href="#agendamento" class="group p-5 rounded-xl border border-gray-200 bg-white
        hover:border-brand hover:bg-gray-50 hover:-translate-y-1 hover:shadow-md transition duration-200">
       <svg class="w-7 h-7 text-navy group-hover:text-brand transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -450,7 +461,6 @@
       <h3 class="mt-4 font-semibold text-navy group-hover:text-brand">Agendamento</h3>
       <p class="text-sm text-gray-500 mt-1">Marca consultas pelo WhatsApp</p>
     </a>
-
     <a href="#lembretes" class="group p-5 rounded-xl border border-gray-200 bg-white
        hover:border-brand hover:bg-gray-50 hover:-translate-y-1 hover:shadow-md transition duration-200">
       <svg class="w-7 h-7 text-navy group-hover:text-brand transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -459,7 +469,7 @@
       <h3 class="mt-4 font-semibold text-navy group-hover:text-brand">Lembrete</h3>
       <p class="text-sm text-gray-500 mt-1">Envio de lembrete e confirmação automática</p>
     </a>
-
+-->
 <!--
     <a href="#confirmacao" class="group p-5 rounded-xl border border-gray-200 bg-white
        hover:border-brand hover:bg-gray-50 hover:-translate-y-1 hover:shadow-md transition duration-200">
@@ -470,7 +480,7 @@
       <p class="text-sm text-gray-500 mt-1">Reduz faltas automaticamente</p>
     </a>
 -->
-
+<!--
     <a href="#relatorios" class="group p-5 rounded-xl border border-gray-200 bg-white
        hover:border-brand hover:bg-gray-50 hover:-translate-y-1 hover:shadow-md transition duration-200">
       <svg class="w-7 h-7 text-navy group-hover:text-brand transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -479,7 +489,6 @@
       <h3 class="mt-4 font-semibold text-navy group-hover:text-brand">Relatórios</h3>
       <p class="text-sm text-gray-500 mt-1">Acompanhe o ritmo da sua clínica</p>
     </a>
-
     <a href="#integracoes" class="group p-5 rounded-xl border border-gray-200 bg-white
        hover:border-brand hover:bg-gray-50 hover:-translate-y-1 hover:shadow-md transition duration-200">
       <svg class="w-7 h-7 text-navy group-hover:text-brand transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -488,7 +497,6 @@
       <h3 class="mt-4 font-semibold text-navy group-hover:text-brand">Integrações</h3>
       <p class="text-sm text-gray-500 mt-1">Conecta ao seu sistema</p>
     </a>
-
     <a href="#contato" class="group p-5 rounded-xl border border-gray-200 bg-white
        hover:border-brand hover:bg-gray-50 hover:-translate-y-1 hover:shadow-md transition duration-200">
       <svg class="w-7 h-7 text-navy group-hover:text-brand transition" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -497,9 +505,9 @@
       <h3 class="mt-4 font-semibold text-navy group-hover:text-brand">Suporte</h3>
       <p class="text-sm text-gray-500 mt-1">Nossa equipe pronta para ajudar</p>
     </a>
-
   </div>
 </section>
+-->
 
 <!-- ========== HERO ========== -->
 <!--
@@ -795,27 +803,27 @@
     </div>
 
     <div class="bg-white text-slate-700 rounded-2xl p-7 md:p-8 shadow-2xl">
-      <h4 class="font-bold text-navy mb-5">📊 Resumo Mensal · Consultório exemplo</h4>
+      <h4 class="font-bold text-navy mb-5">📊 Resumo Mensal · Consultório Exemplo</h4>
       <div class="grid grid-cols-2 gap-4">
         <div class="bg-slate-100 rounded-xl p-4">
-          <p class="text-3xl font-bold text-brand leading-none">322</p>
-          <p class="mt-2 text-sm text-slate-500">consultas foram agendadas pelo Assistente</p>
+          <p class="text-3xl font-bold !text-brand leading-none">322</p>
+          <p class="mt-2 text-sm !text-slate-500">consultas agendadas pelo Assistente</p>
         </div>
         <div class="bg-slate-100 rounded-xl p-4">
-          <p class="text-3xl font-bold text-brand leading-none">21,4%</p>
-          <p class="mt-2 text-sm text-slate-500">agendamentos realizados fora do horário comercial</p>
+          <p class="text-3xl font-bold !text-brand leading-none">21,4%</p>
+          <p class="mt-2 text-sm !text-slate-500">agendamentos realizados fora do horário comercial</p>
         </div>
         <div class="bg-slate-100 rounded-xl p-4">
-          <p class="text-3xl font-bold text-brand leading-none">73,4%</p>
-          <p class="mt-2 text-sm text-slate-500">dos pacientes confirmaram pelo lembrete</p>
+          <p class="text-3xl font-bold !text-brand leading-none">73,4%</p>
+          <p class="mt-2 text-sm !text-slate-500">dos pacientes confirmaram pelo lembrete</p>
         </div>
         <div class="bg-slate-100 rounded-xl p-4">
-          <p class="text-3xl font-bold text-brand leading-none">9,4%</p>
-          <p class="mt-2 text-sm text-slate-500">vagas foram recuperadas, faltando menos de 24h para a consulta</p>
+          <p class="text-3xl font-bold !text-brand leading-none">9,4%</p>
+          <p class="mt-2 text-sm !text-slate-500">vagas foram recuperadas, com menos de 24h para a consulta</p>
         </div>
       </div>
-      <p class="mt-4 text-xs text-slate-500">
-        Exemplo reduzido do relatório mensal.<br>São contados apenas as ações do Assistente, o que é realizado pela secretária não é incluído.
+      <p class="mt-2 text-sm !text-slate-500">
+        Exemplo reduzido do relatório mensal.<br>São contadas apenas as ações do Assistente, a produtividade da secretária não é incluída.
       </p>
     </div>
   </div>
@@ -838,15 +846,15 @@
       <ul class="space-y-6">
         <li>
           <h3 class="font-bold text-slate-900 text-base">Agenda Sempre Cheia</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Vagas canceladas são liberadas imediatamente para serem preenchidas.</p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Vagas canceladas são liberadas imediatamente para serem preenchidas.</p>
         </li>
         <li>
-          <h3 class="font-bold text-slate-900 text-base">Novos pacientes</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Captados de madrugada, aos domingos e nos feriados.</p>
+          <h3 class="font-bold text-slate-900 text-base">Mais receita</h3>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Novos pacientes captados à noite, madrugada, finais de semana e feriados.</p>
         </li>
         <li>
           <h3 class="font-bold text-slate-900 text-base">Previsibilidade</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Menos faltas, faturamento mais estável.</p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Menos faltas, faturamento mais estável.</p>
         </li>
       </ul>
     </div>
@@ -859,15 +867,15 @@
       <ul class="space-y-6">
         <li>
           <h3 class="font-bold text-slate-900 text-base">Menos repetição</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Dúvidas e agendamentos simples ficam com o Assistente.</p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Dúvidas e agendamentos simples ficam com o Assistente.</p>
         </li>
         <li>
           <h3 class="font-bold text-slate-900 text-base">Recepção VIP</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Atenção total a quem está na sala de espera.</p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Atenção total a quem está na sala de espera.</p>
         </li>
         <li>
           <h3 class="font-bold text-slate-900 text-base">Paz de Espírito</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Nada de 200 mensagens acumuladas na segunda-feira.</p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Nada de 200 mensagens acumuladas na segunda-feira.</p>
         </li>
       </ul>
     </div>
@@ -880,15 +888,15 @@
       <ul class="space-y-6">
         <li>
           <h3 class="font-bold text-slate-900 text-base">Respostas em Segundos</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Sem ficar horas esperando retorno.<br><br></p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Sem ficar horas esperando retorno.<br><br></p>
         </li>
         <li>
           <h3 class="font-bold text-slate-900 text-base">Autonomia 24/7</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Marca consultas e remarca quando quiser.<br><br></p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Marca consultas e remarca quando quiser.<br><br></p>
         </li>
         <li>
           <h3 class="font-bold text-slate-900 text-base">Cuidado Proativo</h3>
-          <p class="mt-1 text-sm text-slate-500 leading-relaxed text-justify">Lembretes que demonstram organização.</p>
+          <p class="mt-1 text-sm text-slate-500 leading-relaxed">Lembretes que demonstram organização.</p>
         </li>
       </ul>
     </div>
@@ -956,7 +964,7 @@
 </script>
 
 
-<!-- 10. OFERTA -->
+<!-- 10. OFERTA
 <section id="oferta">
   <div class="container">
     <div class="offer">
@@ -969,10 +977,74 @@
         <div class="item"><div class="num">03</div><div><h3>Sem fidelidade ou multa</h3><p>Mensalidade simples. Cancele quando quiser.</p></div></div>
         <div class="item"><div class="num">04</div><div><h3>Indique e ganhe</h3><p>1 mês de isenção para cada clínica indicada que fechar.</p></div></div>
       </div>
-      <a href="https://wa.me/555196975554?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Assistente%20para%20a%20minha%20clinica" class="btn btn-primary">Testar 30 dias grátis →</a>
+      <a href="https://wa.me/55[NUMERO]?text=Quero%20testar%20o%20Assistente" class="btn btn-primary">Testar 30 dias grátis →</a>
     </div>
   </div>
 </section>
+-->
+<!-- 9. DEPOIMENTOS (substituir por reais) -->
+<section class="bg-soft">
+  <div class="max-w-6xl mx-auto px-5 text-center">
+    <p class="eyebrow">Quem usa recomenda</p>
+    <h2 class="!text-navy">O que dizem nossos clientes</h2>
+  </div>
+  <div class="max-w-6xl mx-auto px-5 mt-12 grid md:grid-cols-3 gap-6 text-left">
+    <div class="testi"><p>"[Depoimento real sobre agenda cheia]"</p><div class="who"><div class="avatar"></div><div><b>Dr(a). Nome</b><span>Especialidade · Cidade</span></div></div></div>
+    <div class="testi"><p>"[Depoimento real da secretária]"</p><div class="who"><div class="avatar"></div><div><b>Nome</b><span>Secretária · Clínica X</span></div></div></div>
+    <div class="testi"><p>"[Depoimento real sobre faltas]"</p><div class="who"><div class="avatar"></div><div><b>Dr(a). Nome</b><span>Especialidade · Cidade</span></div></div></div>
+  </div>
+</section>
+
+
+<!-- 10. OFERTA -->
+<section id="oferta" class="bg-white">
+  <div class="max-w-6xl mx-auto px-5 py-16">
+    <div class="bg-navy rounded-3xl px-6 py-10 md:px-12 md:py-14 text-center shadow-2xl">
+      <p class="text-xs font-semibold !text-emerald-300 uppercase tracking-wide">Avalie antes de investir</p>
+      <h2 class="mt-3 text-3xl md:text-4xl font-bold !text-white leading-tight">O risco é todo nosso</h2>
+      <p class="mt-5 text-lg !text-slate-300 leading-relaxed max-w-2xl mx-auto">
+        Avalie o Assistente por 30 dias antes de decidir. Se não fizer sentido, é só encerrar.
+      </p>
+
+      <div class="mt-10 grid md:grid-cols-2 gap-5 text-left">
+        <div class="flex gap-4 rounded-xl p-5">
+          <div class="shrink-0 w-11 h-11 rounded-lg bg-emerald-400/15 !text-emerald-300 font-bold flex items-center justify-center">01</div>
+          <div>
+            <h3 class="font-bold !text-white">1º mês por nossa conta</h3>
+            <p class="mt-1 text-sm !text-slate-300">Você mesmo avalia se o Assistente é a solução certa.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-xl p-5">
+          <div class="shrink-0 w-11 h-11 rounded-lg bg-emerald-400/15 !text-emerald-300 font-bold flex items-center justify-center">02</div>
+          <div>
+            <h3 class="font-bold !text-white">Sem taxa de implantação</h3>
+            <p class="mt-1 text-sm !text-slate-300">Você não paga nada para começar.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-xl p-5">
+          <div class="shrink-0 w-11 h-11 rounded-lg bg-emerald-400/15 !text-emerald-300 font-bold flex items-center justify-center">03</div>
+          <div>
+            <h3 class="font-bold !text-white">Sem fidelidade ou multa</h3>
+            <p class="mt-1 text-sm !text-slate-300">Nenhuma letra miúda, nada de pegadinhas. Cancele quando quiser.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-xl p-5">
+          <div class="shrink-0 w-11 h-11 rounded-lg bg-emerald-400/15 !text-emerald-300 font-bold flex items-center justify-center">04</div>
+          <div>
+            <h3 class="font-bold !text-white">Indique e ganhe</h3>
+            <p class="mt-1 text-sm !text-slate-300">1 mês de isenção para cada clínica indicada que fechar conosco.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/55[NUMERO]?text=Quero%20testar%20o%20Assistente"
+         class="mt-10 inline-block bg-emerald-500 hover:bg-emerald-400 !text-white font-semibold text-lg px-8 py-4 rounded-xl shadow-lg transition">
+        Testar 30 dias grátis →
+      </a>
+    </div>
+  </div>
+</section>
+
 
 
 <!--
@@ -1094,14 +1166,24 @@
     <a href="https://wa.me/555196975554?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Assistente%20para%20a%20minha%20clinica." target="_blank" class="inline-block bg-brand hover:bg-brandDark text-white font-semibold px-8 py-4 rounded-lg transition">Solicitar meu teste sem riscos →</a>
   </div>
 </section>
-
-<!-- ========== RODAPÉ ========== -->
+-->
+<!-- ========== RODAPÉ ==========
 <footer class="border-t border-slate-200">
   <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-4 justify-between items-center text-sm">
     <p>© 2026 Santos³ Tecnologia. Todos os direitos reservados.</p>
-    <!--
       <a href="privacidade.html" class="hover:text-brand">Política de Privacidade</a>
-    -->
+  </div>
+</footer>
+-->
+<!-- FOOTER -->
+<footer>
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-4 justify-between items-center text-sm">
+<!--  <div class="container"> -->
+    <div><b style="color:#fff">Santos³ Tecnologia</b> · Todos os direitos reservados.<br>Porto Alegre · RS</div>
+<!--    <div><b style="color:#fff">Santos³ Tecnologia</b><br>CNPJ [00.000.000/0001-00] · [Endereço] · Porto Alegre/RS</div> -->
+    <div><a href="privacidade.html">Política de Privacidade</a> · <br>© 2026 Santos³ Tecnologia</div>
+   
+<!--    <div><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a><br>© 2026 Santos³ Tecnologia</div> -->
   </div>
 </footer>
 
