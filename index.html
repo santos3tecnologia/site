@@ -167,7 +167,6 @@
 
   /* FAQ */
   .faq{max-width:820px;margin:40px auto 0}
-  details{border-bottom:1px solid var(--line);padding:20px 0}
   summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
   summary::after{content:"+";font-size:22px;color:var(--green)}
   details[open] summary::after{content:"–"}
@@ -719,11 +718,11 @@
           <div class="flex items-center font-bold text-navy text-lg">🪑 Cancelamentos de última hora</div>
           <div class="bg-rose card-hover">
             <p class="font-semibold text-navy">❌ Horários ociosos</p>
-            <p class="mt-1 text-justify">O cancelamento chega no meio de dezenas de mensagens e a secretária não percebe a tempo de agir. O horário fica vazio e a clínica perde receita.</p>
+            <p class="mt-1 text-justify">O cancelamento se perde entre inúmeras mensagens e o horário fica vazio.</p>
           </div>
           <div class="bg-mint card-hover">
             <p class="font-semibold text-navy">✅ Encaixes estratégicos</p>
-            <p class="mt-1 text-justify">No cancelamento de última hora, o Assistente avisa a secretária imediatamente. O encaixe deixa de ser favor ao paciente e vira receita para o consultório.</p>
+            <p class="mt-1 text-justify">No cancelamento de última hora, o Assistente avisa a secretária imediatamente. O encaixe deixa de ser favor ao paciente e vira receita para a clínica.</p>
           </div>
         </div>
 
@@ -732,11 +731,11 @@
           <div class="flex items-center font-bold text-navy text-lg">🔁 Remarcações</div>
           <div class="bg-rose card-hover">
             <p class="font-semibold text-navy">❌ Retrabalho constante</p>
-            <p class="mt-1 text-justify">Cada remarcação exige ligação, troca de mensagens e ajuste manual, e o horário fica vago até alguém perceber.</p>
+            <p class="mt-1 text-justify">Cada troca de horário exige ligação, várias mensagens e ajuste manual na agenda.</p>
           </div>
           <div class="bg-mint card-hover">
             <p class="font-semibold text-navy">✅ Remarcação sem esforço</p>
-            <p class="mt-1 text-justify">O paciente remarca sozinho, e o horário é liberado imediatamente para o próximo paciente que entrar em contato.</p>
+            <p class="mt-1 text-justify">O paciente remarca sozinho pelo chat e o horário antigo é liberado na hora.</p>
           </div>
         </div>
 
@@ -746,7 +745,7 @@
           <div class="flex items-center font-bold text-navy text-lg">💬 Dúvidas frequentes</div>
           <div class="bg-rose card-hover">
             <p class="font-semibold text-navy">❌ Perguntas repetitivas</p>
-            <p class="mt-1 text-justify">A secretária explica valores, convênios e endereço inúmeras vezes por dia.</p>
+            <p class="mt-1 text-justify">A secretária informa inúmeras vezes por dia sobre valores, convênios e endereço.</p>
           </div>
           <div class="bg-mint card-hover">
             <p class="font-semibold text-navy">✅ Respostas padronizadas</p>
@@ -759,7 +758,7 @@
           <div class="flex items-center font-bold text-navy text-lg">📊 Gestão</div>
           <div class="bg-rose card-hover">
             <p class="font-semibold text-navy">❌ Pouca visibilidade</p>
-            <p class="mt-1 text-justify">Sem números claros sobre agendamentos, cancelamentos e confirmações.</p>
+            <p class="mt-1 text-justify">Você não sabe quantas consultas perdeu nem por quê.</p>
           </div>
           <div class="bg-mint card-hover">
             <p class="font-semibold text-navy">✅ Dados na mão</p>
@@ -1175,14 +1174,41 @@
   </div>
 </footer>
 -->
+
+<!-- 11. FAQ -->
+<section id="faq" class="bg-soft">
+  <div class="max-w-3xl mx-auto px-5">
+    <div class="text-center">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2 class="text-3xl md:text-4xl font-extrabold !text-navy">Perguntas que todo médico faz</h2>
+    </div>
+
+    <div class="mt-10 divide-y divide-slate-200 [&_summary]:flex [&_summary]:justify-between [&_summary]:items-center [&_summary]:gap-4 [&_summary]:py-5 [&_summary]:font-semibold [&_summary]:!text-navy [&_summary]:cursor-pointer [&_summary::-webkit-details-marker]:hidden [&_p]:pb-5 [&_p]:-mt-2">
+      <details><summary>Preciso trocar o número de WhatsApp da clínica?</summary><p>Não. O Assistente funciona no mesmo número que seus pacientes já conhecem, no mesmo WhatsApp que sua secretária já usa. Ela acompanha tudo e pode assumir qualquer conversa quando quiser.</p></details>
+      <details><summary>E se o paciente quiser falar com uma pessoa?</summary><p>Basta pedir. O Assistente avisa a sua secretária, que assume a conversa.</p></details>
+      <details><summary>O Assistente substitui o trabalho da secretária?</summary><p>Não. O Assistente complementa o trabalho da secretária, automatizando tarefas repetitivas e liberando tempo para atividades mais estratégicas.</p></details>
+      <details><summary>Funciona para mais de um médico ou especialidade?</summary><p>Sim. Cada profissional tem sua própria agenda e suas próprias regras.</p></details>
+      <details><summary>E se o Assistente não entender o paciente?</summary><p>Ele não tenta adivinhar. Quando o assunto foge do que pode responder, o Assistente avisa o paciente e passa a conversa para a sua secretária, que continua o atendimento assim que possível. Se for urgente, ele indica o telefone da clínica. Em caso de emergência médica, orienta a procurar o SAMU (192) ou o pronto-socorro mais próximo.</p></details>
+      <details><summary>Está de acordo com a LGPD e o CFM?</summary><p>Sim. O Assistente cuida apenas da parte administrativa, como agendamentos, confirmações e lembretes. Ele nunca passa orientação médica: dúvidas clínicas vão direto para a sua equipe. Coletamos só os dados necessários para o agendamento, com acesso restrito e um contrato de proteção de dados assinado com a clínica. As mensagens vão apenas para pacientes que já têm relação com o consultório. Não fazemos disparos em massa.</p></details>
+      <details><summary>Funciona com convênios?</summary><p>Sim. O Assistente atende pacientes particulares e de convênio, informa quais planos a clínica aceita e agenda conforme as regras definidas por vocês. Autorizações e checagens de carteirinha ficam com a sua secretária.</p></details>
+      <details><summary>Quanto tempo leva para começar?</summary><p>Em até 7 dias o Assistente já está atendendo seus pacientes. Nesse prazo, mapeamos as regras da sua clínica, configuramos tudo e mostramos à sua secretária como acompanhar as conversas. Vocês não precisam fazer nada técnico.</p></details>
+      <details><summary>Quanto custa depois do mês grátis?</summary><p>O valor depende do número de agendas da clínica: quanto mais agendas, menor o custo de cada uma. Para ter uma ideia, evitar uma ou duas faltas por mês já costuma pagar a assinatura. A mensalidade é pré-paga. <a href="#contato">Fale com a gente</a> e receba uma proposta para o seu consultório.</p></details>
+      <details><summary>Posso cancelar quando quiser?</summary><p>Sim. Não há fidelidade nem multa: basta avisar.</p></details>
+      <details><summary>E se quem escrever for um fornecedor ou representante comercial?</summary><p>O Assistente identifica que o assunto não é um agendamento, registra o recado e passa a conversa para a sua secretária, que responde quando puder. Ele não marca horários nem assume compromissos em nome da clínica.</p></details>
+
+    </div>
+
+  </div>
+</section>
+
+
+
 <!-- FOOTER -->
 <footer>
-  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-4 justify-between items-center text-sm">
-<!--  <div class="container"> -->
+  <div class="max-w-6xl mx-auto px-5 h-2 flex flex-col md:flex-row gap-1 md:gap-4 justify-between items-center text-xs md:text-sm">
     <div><b style="color:#fff">Santos³ Tecnologia</b> · Todos os direitos reservados.<br>Porto Alegre · RS</div>
 <!--    <div><b style="color:#fff">Santos³ Tecnologia</b><br>CNPJ [00.000.000/0001-00] · [Endereço] · Porto Alegre/RS</div> -->
     <div><a href="privacidade.html">Política de Privacidade</a> · <br>© 2026 Santos³ Tecnologia</div>
-   
 <!--    <div><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a><br>© 2026 Santos³ Tecnologia</div> -->
   </div>
 </footer>
