@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Assistente Virtual para Clínicas | Sua agenda sempre cheia</title>
+  <title>Assistente Virtual de Agendamentos para Clínicas | Sua agenda sempre cheia</title>
   <meta name="description" content="Assistente virtual com IA no WhatsApp para clínicas médicas. Agendamento 24/7, lembretes e recuperação de agenda.">
   <link rel="icon" href="assets/img/favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -266,7 +266,7 @@
         </button>
       </form>
 -->
-      <a href="#contato"
+      <a href="https://wa.me/555196975554?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Assistente%20para%20a%20minha%20cl%C3%ADnica."
          class="mt-3 text-center border border-white/70 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-white hover:text-navy transition">
         Agendar demonstração
       </a>
@@ -280,8 +280,8 @@
     form.addEventListener('submit', e => {
       e.preventDefault();
       const tel = form.querySelector('input[type="tel"]').value.trim();
-      const msg = encodeURIComponent(`Olá! Tenho interesse no Assistente para a minha clínica. Meu WhatsApp: ${tel}`);
-      window.open(`https://wa.me/555196975554?text=${msg}`, '_blank');
+      const msg = encodeURIComponent("https://wa.me/555196975554?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Assistente%20para%20a%20minha%20cl%C3%ADnica.");
+      window.open(`https://wa.me/555196975554?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Assistente%20para%20a%20minha%20cl%C3%ADnica.`, '_blank');
     });
   });
 
